@@ -3,7 +3,9 @@ import axe from "axe-core";
 import { afterEach, describe, expect, it, vi } from "vitest";
 import { EmptyStateCard } from "./empty-state-card";
 import { ExplorePromptModal } from "./explore-prompt-modal";
+import { InlineAlert } from "./inline-alert";
 import { LoadingSkeleton, LoadingSpinner, PageLoader } from "./loading";
+import { ModalDialog } from "./modal-dialog";
 import { StatusBanner } from "./status-banner";
 import { VisitorBanner } from "./visitor-banner";
 
@@ -62,6 +64,26 @@ describe("shared UI patterns", () => {
 
     expect(screen.getByRole("alert")).toBeTruthy();
     expect(screen.getByText("Loading...")).toBeTruthy();
+    const results = await axe.run(container, { rules: { "color-contrast": { enabled: false } } });
+    expect(results.violations).toEqual([]);
+  });
+
+  it("renders ModalDialog and InlineAlert with accessible roles and Escape handling", async () => {
+    const onClose = vi.fn();
+    const { container } = render(
+      <ModalDialog open title="Edit bill" closeLabel="Close dialog" onClose={onClose}>
+        <InlineAlert tone="error" message="Enter a valid amount." />
+        <InlineAlert tone="success" message="Saved cleanly." />
+      </ModalDialog>,
+    );
+
+    expect(screen.getByRole("dialog", { name: "Edit bill" })).toBeTruthy();
+    expect(screen.getByRole("alert")).toBeTruthy();
+    expect(screen.getByRole("status")).toBeTruthy();
+
+    fireEvent.keyDown(window, { key: "Escape" });
+    expect(onClose).toHaveBeenCalledOnce();
+
     const results = await axe.run(container, { rules: { "color-contrast": { enabled: false } } });
     expect(results.violations).toEqual([]);
   });

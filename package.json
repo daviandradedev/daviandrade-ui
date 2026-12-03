@@ -1,6 +1,6 @@
 {
   "name": "@daviandrade/ui",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Shared accessible header, footer, preference switches, and brand primitives for daviandrade.dev apps.",
   "license": "MIT",
   "author": "Davi Andrade <daviandrade.dev@gmail.com>",

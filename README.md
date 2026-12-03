@@ -15,7 +15,7 @@ Shared accessible UI shell, feedback patterns, and system pages for the `daviand
 - **Brand**: `BrandWordmark`, `BrandIcon`, `BrandFavicon`, and `ProjectBrand` (circular favicon-style initial + uppercase title)
 - **Header & Footer**: `SiteHeader` (desktop centered title + liquid-glass mobile menu), `SiteFooter`, `PreferencesBar`, and `AccountControls`
 - **Controls**: `LanguageToggle`, `ThemeToggle`, `PreferenceSwitch`, `CommandTrigger`, and `HeaderButton`
-- **Patterns**: `VisitorBanner`, `ExplorePromptModal`, `StatusBanner`, `EmptyStateCard`, and `Loading`
+- **Patterns**: `VisitorBanner`, `ExplorePromptModal`, `ModalDialog`, `InlineAlert`, `StatusBanner`, `EmptyStateCard`, and `Loading`
 - **System pages**: `StatusPage` (404, 403, 500, offline, maintenance) and `RedirectPage`
 
 ### Ecosystem
@@ -27,6 +27,7 @@ This design system defines the shared visual tokens, accessibility contract (WCA
 | Portfolio | `#243c1d` | [daviandrade.dev](https://daviandrade.dev) |
 | Auth Hub | `#243c1d` | [auth.daviandrade.dev](https://auth.daviandrade.dev) |
 | Riteflow | `#1d4ed8` | [riteflow.daviandrade.dev](https://riteflow.daviandrade.dev) |
+| ClearSplit | `#eab308` | [clearsplit.daviandrade.dev](https://clearsplit.daviandrade.dev) |
 | Seriesaholic | `#0f766e` | [seriesaholic.daviandrade.dev](https://seriesaholic.daviandrade.dev) |
 | Work Schedule | `#b91c1c` | [work-schedule.daviandrade.dev](https://work-schedule.daviandrade.dev) |
 | Asebili | `#6d5df6` | [asebili-instructor.daviandrade.dev](https://asebili-instructor.daviandrade.dev) |
@@ -95,12 +96,12 @@ Created by **Davi Andrade** ([daviandrade.dev](https://daviandrade.dev) · [@dav
 - **Marca**: `BrandWordmark`, `BrandIcon`, `BrandFavicon` e `ProjectBrand` (inicial circular no estilo do favicon + nome do projeto)
 - **Header e Footer**: `SiteHeader` (título centralizado no desktop + menu flutuante liquid glass no mobile), `SiteFooter`, `PreferencesBar` e `AccountControls`
 - **Controles**: `LanguageToggle`, `ThemeToggle`, `PreferenceSwitch`, `CommandTrigger` e `HeaderButton`
-- **Padrões de interface**: `VisitorBanner`, `ExplorePromptModal`, `StatusBanner`, `EmptyStateCard` e `Loading`
+- **Padrões de interface**: `VisitorBanner`, `ExplorePromptModal`, `ModalDialog`, `InlineAlert`, `StatusBanner`, `EmptyStateCard` e `Loading`
 - **Páginas de sistema**: `StatusPage` (404, 403, 500, offline, manutenção) e `RedirectPage`
 
 ### Ecossistema
 
-Este design system padroniza tokens visuais, acessibilidade (WCAG 2.2 AA) e arquitetura de navegação nos 6 produtos do ecossistema `daviandrade.dev` (Portfólio, Auth Hub, Riteflow, Seriesaholic, Work Schedule e Asebili).
+Este design system padroniza tokens visuais, acessibilidade (WCAG 2.2 AA) e arquitetura de navegação nos 7 produtos do ecossistema `daviandrade.dev` (Portfólio, Auth Hub, Riteflow, ClearSplit, Seriesaholic, Work Schedule e Asebili).
 
 ### Instalação
 

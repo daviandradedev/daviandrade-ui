@@ -21,18 +21,19 @@ export const EcosystemSet: Story = {
   render: () => (
     <div style={{ display: "flex", alignItems: "center", gap: "1.25rem", flexWrap: "wrap" }}>
       {[
-        ["D", "#243c1d", "Portfolio"],
-        ["A", "#243c1d", "Auth"],
-        ["S", "#0f766e", "Seriesaholic"],
-        ["W", "#b91c1c", "Work Schedule"],
-        ["R", "#1d4ed8", "Riteflow"],
-        ["A", "#6d5df6", "Asebili"],
-      ].map(([letter, bg, label]) => (
+        ["D", "#243c1d", "#ffffff", "Portfolio"],
+        ["A", "#243c1d", "#ffffff", "Auth"],
+        ["S", "#0f766e", "#ffffff", "Seriesaholic"],
+        ["W", "#b91c1c", "#ffffff", "Work Schedule"],
+        ["R", "#1d4ed8", "#ffffff", "Riteflow"],
+        ["C", "#eab308", "#141413", "ClearSplit"],
+        ["A", "#6d5df6", "#ffffff", "Asebili"],
+      ].map(([letter, bg, fg, label]) => (
         <div
           key={label}
           style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: "0.4rem" }}
         >
-          <BrandFavicon letter={letter} background={bg} size={48} title={label} />
+          <BrandFavicon letter={letter} background={bg} foreground={fg} size={48} title={label} />
           <span style={{ fontSize: "0.75rem", color: "var(--da-muted)" }}>{label}</span>
         </div>
       ))}
