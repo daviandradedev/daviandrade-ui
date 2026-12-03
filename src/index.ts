@@ -32,6 +32,15 @@ export {
   type ExplorePromptModalProps,
 } from "./components/explore-prompt-modal";
 export {
+  InlineAlert,
+  type InlineAlertProps,
+  type InlineAlertTone,
+} from "./components/inline-alert";
+export {
+  ModalDialog,
+  type ModalDialogProps,
+} from "./components/modal-dialog";
+export {
   HeaderButton,
   type HeaderButtonProps,
   type HeaderButtonVariant,
